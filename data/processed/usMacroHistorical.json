@@ -6377,8 +6377,8 @@
   {
     "date": "2026-10",
     "valDate": "2026-10-30",
-    "gSecYield": 5.21,
-    "sp500": 7805.45,
+    "gSecYield": 5.15,
+    "sp500": 7690.73,
     "repoRate": 3.88,
     "gdpIndex": 24026.834,
     "debtToGDP": 121.02875,
@@ -6394,11 +6394,11 @@
     "realRate": -0.16,
     "debtStress": 3.33,
     "volatilityRatio": 0.25803300806924906,
-    "vix": 15.21
+    "vix": 18.44
   },
   {
     "date": "2026-11",
-    "valDate": "2026-11-13",
+    "valDate": "2026-11-19",
     "gSecYield": 4.91,
     "sp500": 7541.4,
     "repoRate": 3.88,

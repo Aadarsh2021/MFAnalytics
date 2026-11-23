@@ -5948,7 +5948,7 @@
     "gdpGrowth": 8.4033450725858,
     "gSecYield": 6.732,
     "forexReserves": 584.64,
-    "bankCredit": 345910.779,
+    "bankCredit": 363496.193,
     "cpiInflation": 0,
     "wpiInflation": 0,
     "realRate": 6.75,
@@ -6211,7 +6211,7 @@
     "realGDP": 53131006.2,
     "gdpGrowth": 0,
     "gSecYield": 7.06,
-    "forexReserves": 631.88,
+    "forexReserves": 631.72,
     "bankCredit": 345910.779,
     "cpiInflation": 0,
     "wpiInflation": 0,
@@ -6236,14 +6236,14 @@
   },
   {
     "date": "2026-10",
-    "inrUsd": 96.42,
+    "inrUsd": 95.28,
     "repoRate": 4.25,
     "cpiIndex": 153.0345,
     "wpiIndex": 114.643909070312,
     "nominalGDP": 514939140318.756,
     "realGDP": 53131006.2,
     "gdpGrowth": -34.7,
-    "gSecYield": 6.272,
+    "gSecYield": 7.38,
     "forexReserves": 607.89,
     "bankCredit": 345910.779,
     "cpiInflation": 0,
@@ -6282,7 +6282,7 @@
     "cpiInflation": 0,
     "wpiInflation": 0,
     "realRate": 4.25,
-    "valDate": "2026-11-06"
+    "valDate": "2026-11-13"
   },
   {
     "date": "2026-11-02",
