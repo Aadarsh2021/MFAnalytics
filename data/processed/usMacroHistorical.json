@@ -6185,7 +6185,7 @@
     "debtStress": 3.93,
     "volatilityRatio": 0.24330380556816705,
     "vix": 16.15,
-    "m2Money": 22386.6,
+    "m2Money": 22386.7,
     "gdpNominal": 31906.274
   },
   {
@@ -6279,7 +6279,7 @@
     "debtStress": 3.33,
     "volatilityRatio": 0.25803300806924906,
     "vix": 15.32,
-    "m2Money": 22980.9
+    "m2Money": 22980.8
   },
   {
     "date": "2026-06",
@@ -6302,7 +6302,7 @@
     "debtStress": 3.33,
     "volatilityRatio": 0.25803300806924906,
     "vix": 17.65,
-    "m2Money": 23077.7
+    "m2Money": 23077.6
   },
   {
     "date": "2026-07",
@@ -6310,23 +6310,23 @@
     "gSecYield": 4.65,
     "sp500": 7428.78,
     "repoRate": 3.63,
-    "gdpIndex": 24611.077,
+    "gdpIndex": 24665.201,
     "debtToGDP": 121.02875,
-    "pceIndex": 131.187,
+    "pceIndex": 131.185,
     "cpiIndex": 332.813,
     "interest_expense": 1328.827,
     "cbGoldBuying": 73.28452566666667,
     "goldPrice": 5030.4,
     "cpiInflation": 3.3,
-    "gdpGrowth": 2.07,
+    "gdpGrowth": 2.29,
     "inflationVol": 0.5160660161384981,
     "volatility": 0.10582180240708713,
     "realRate": 0.33,
-    "debtStress": 4.03,
+    "debtStress": 4.02,
     "volatilityRatio": 0.25803300806924906,
     "vix": 18.67,
-    "m2Money": 23177.4,
-    "gdpNominal": 33010.036
+    "m2Money": 23177.3,
+    "gdpNominal": 33056.203
   },
   {
     "date": "2026-08",
@@ -6336,7 +6336,7 @@
     "repoRate": 3.63,
     "gdpIndex": 24026.834,
     "debtToGDP": 121.02875,
-    "pceIndex": 131.611,
+    "pceIndex": 131.625,
     "cpiIndex": 334.131,
     "interest_expense": 1199.189,
     "cbGoldBuying": 73.28452566666667,
@@ -6349,7 +6349,7 @@
     "debtStress": 3.33,
     "volatilityRatio": 0.25803300806924906,
     "vix": 14.92,
-    "m2Money": 23300.9
+    "m2Money": 23300.8
   },
   {
     "date": "2026-09",
@@ -6359,7 +6359,7 @@
     "repoRate": 3.75,
     "gdpIndex": 24026.834,
     "debtToGDP": 121.02875,
-    "pceIndex": 132.257,
+    "pceIndex": 132.283,
     "cpiIndex": 336.298,
     "interest_expense": 1199.189,
     "cbGoldBuying": 73.28452566666667,
@@ -6372,17 +6372,17 @@
     "debtStress": 3.33,
     "volatilityRatio": 0.25803300806924906,
     "vix": 16.07,
-    "m2Money": 23413.9
+    "m2Money": 23414.3
   },
   {
     "date": "2026-10",
     "valDate": "2026-10-30",
-    "gSecYield": 5.15,
-    "sp500": 7690.73,
+    "gSecYield": 5,
+    "sp500": 7623.68,
     "repoRate": 3.88,
     "gdpIndex": 24026.834,
     "debtToGDP": 121.02875,
-    "pceIndex": 128.093,
+    "pceIndex": 132.703,
     "cpiIndex": 337.476,
     "interest_expense": 1199.189,
     "cbGoldBuying": 73.28452566666667,
@@ -6394,11 +6394,12 @@
     "realRate": -0.16,
     "debtStress": 3.33,
     "volatilityRatio": 0.25803300806924906,
-    "vix": 18.44
+    "vix": 18.39,
+    "m2Money": 23532.8
   },
   {
     "date": "2026-11",
-    "valDate": "2026-11-19",
+    "valDate": "2026-11-26",
     "gSecYield": 4.91,
     "sp500": 7541.4,
     "repoRate": 3.88,
